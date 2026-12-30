@@ -11,5 +11,3 @@ Desenvolvedor Autônomo Front-end em migração para DevOps.
 
 Atualmente, meu foco é o desenvolvimento front-end com React e TypeScript, com atenção a acessibilidade, responsividade e experiência do usuário em contextos de saúde pública.
 Também estudo componentização, padrões de interface e performance para construir aplicações web consistentes e reutilizáveis.
-
-[LinkedIn](https://www.linkedin.com/in/vitor-farias-rec)

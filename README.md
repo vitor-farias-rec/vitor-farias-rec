@@ -1,16 +1,15 @@
-## Hi there 👋
+# Olá, eu sou o Vitor 👋
 
-<!--
-**vitor-farias-rec/vitor-farias-rec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Autônomo Front-end em migração para DevOps.
 
-Here are some ideas to get you started:
+## 🎯 Metas de Tech
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Qualidade de IA:** aprender avaliação de modelos e agentes — datasets, métricas de acurácia/alucinação/custo/latência, guardrails e segurança, com atenção a contextos sensíveis como serviços de saúde
+- **DevOps:** dominar GitHub Actions, Docker e Linux para automação de builds e entregas
+
+## 🚀 Foco Atual
+
+Atualmente, meu foco é o desenvolvimento front-end com React e TypeScript, com atenção a acessibilidade, responsividade e experiência do usuário em contextos de saúde pública.
+Também estudo componentização, padrões de interface e performance para construir aplicações web consistentes e reutilizáveis.
+
+[LinkedIn](https://www.linkedin.com/in/vitor-farias-rec)
